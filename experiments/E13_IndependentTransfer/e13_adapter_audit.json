@@ -1,0 +1,41 @@
+{
+  "val": {
+    "windows": 62,
+    "merged_windows": 62,
+    "start_ns": 1522676642562000000,
+    "end_ns": 1522727994091000000,
+    "events": 51850,
+    "signal_ge_065": 51850,
+    "signal_percentiles": [
+      0.7240308582449373,
+      0.7240308582449373,
+      0.7240308582449373,
+      0.7911861137897782,
+      0.9525554484088717,
+      1.0
+    ],
+    "saturated_signals": 1
+  },
+  "test": {
+    "windows": 1342,
+    "merged_windows": 1318,
+    "start_ns": 1523419200002000000,
+    "end_ns": 1523591940208000000,
+    "events": 4408621,
+    "signal_ge_065": 4408621,
+    "signal_percentiles": [
+      0.7240308582449373,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "saturated_signals": 3705012
+  },
+  "method": "Validation-fitted statistical rarity",
+  "orthrus_anomaly_scores_used": false,
+  "malicious_labels_used": false,
+  "sensor": "Constant placeholder",
+  "timestamp_unit": "Seconds"
+}

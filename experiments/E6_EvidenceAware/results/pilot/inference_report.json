@@ -1,0 +1,13 @@
+{
+  "experiment": "E6-Frozen-E5-Inference",
+  "events": 19176,
+  "alert_budget": 6520,
+  "candidate_children": 6514,
+  "accepted_edges": 3765,
+  "reranker_sha256": "c0dacf1f5821070bfff90f01850036acc9e6662f11ee2098893aa61ca36aca0f",
+  "gate_sha256": "31218c481a0caa60267ffa995b053e81aa95adc4a42a91df60c6c257ac7e2e05",
+  "sparse_cutoff": 0.725,
+  "dense_cutoff": 0.8,
+  "density_boundary": 16,
+  "e6_ground_truth_used_for_inference": false
+}

@@ -1,0 +1,19 @@
+{
+  "training_events": 10700,
+  "test_events": 4408621,
+  "alert_budget": 4408621,
+  "selected_events": 4408621,
+  "selection_fraction": 1.0,
+  "detector_probability_percentiles": [
+    0.0017755670160454174,
+    0.8629852224542841,
+    0.9999999999380524,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "feature_equivalence_check": "PASS",
+  "public_label_training": false,
+  "orthrus_scores_used": false,
+  "training_telemetry_sha256": "1207cf5502708635dc1ee5ad7268c4f82a156ad792878205ff81388607e6fef5"
+}

@@ -1,0 +1,14 @@
+{
+  "events": 19176,
+  "true_actions": 10700,
+  "inferred_groups": 10467,
+  "pure_groups": 9737,
+  "group_purity_fraction": 0.930257,
+  "weighted_purity": 0.953744,
+  "true_same_action_pairs": 8476,
+  "predicted_same_action_pairs": 9479,
+  "correct_same_action_pairs": 7959,
+  "pairwise_precision": 0.839646,
+  "pairwise_recall": 0.939004,
+  "pairwise_f1": 0.88655
+}

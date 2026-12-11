@@ -1,0 +1,13 @@
+{
+  "population_events": 4408621,
+  "sampled_children": 10000,
+  "eligible_sampled_children": 9718,
+  "accepted_sampled_children": 4450,
+  "sample_seed": 14001,
+  "candidate_history_preserved": true,
+  "ranker_retrained": false,
+  "gate_retrained": false,
+  "runtime_seconds": 68.36425948143005,
+  "scope": "Sampled provenance structural consistency",
+  "causal_accuracy_evaluated": false
+}

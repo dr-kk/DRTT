@@ -1,0 +1,13 @@
+{
+  "population_events": 4408621,
+  "sampled_children": 2,
+  "eligible_sampled_children": 2,
+  "accepted_sampled_children": 0,
+  "sample_seed": 14001,
+  "candidate_history_preserved": true,
+  "ranker_retrained": false,
+  "gate_retrained": false,
+  "runtime_seconds": 16.37200403213501,
+  "scope": "Report-associated targeted reconstruction",
+  "causal_accuracy_evaluated": false
+}

@@ -1,0 +1,37 @@
+{
+  "val": {
+    "events": 51850,
+    "signal_ge_065": 18148,
+    "signal_percentiles": [
+      0.0,
+      0.02412644545117005,
+      0.09018343825002051,
+      0.6907916195085758,
+      0.8294091870715244,
+      0.8927354330588511
+    ],
+    "saturated": 0
+  },
+  "test": {
+    "events": 4408621,
+    "signal_ge_065": 3206880,
+    "signal_percentiles": [
+      0.0,
+      0.40717239705739094,
+      0.6873760332568482,
+      0.8287189050900947,
+      0.8766221526402517,
+      0.9084697359917797
+    ],
+    "saturated": 0
+  },
+  "orthrus_scores_used": false,
+  "malicious_labels_used": false,
+  "calibration": 0.5161944629829374,
+  "features": [
+    "operation rarity",
+    "source interarrival time",
+    "destination interarrival time",
+    "self loop"
+  ]
+}

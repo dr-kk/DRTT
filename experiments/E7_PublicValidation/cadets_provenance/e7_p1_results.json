@@ -1,0 +1,19 @@
+{
+  "window_events": 5178600,
+  "seed_events": 14,
+  "seed_subjects": 7,
+  "graph_events": 1159,
+  "unique_nodes": 82,
+  "unique_typed_edges": 220,
+  "volume_reduction_pct": 99.97761943382382,
+  "indicator_coverage_pct": 100.0,
+  "indicator_counts": {
+    "External connection": 4,
+    "Alternate C2": 2,
+    "Primary C2": 2,
+    "Sensitive file access": 1
+  },
+  "maximum_same_process_indicators": 3,
+  "independent_detection_evaluation": false,
+  "complete_causal_chain_verified": false
+}

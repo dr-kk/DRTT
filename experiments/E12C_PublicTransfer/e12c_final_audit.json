@@ -1,0 +1,16 @@
+{
+  "test_events": 727885,
+  "selected_events": 396168,
+  "eligible_children": 362965,
+  "total_candidate_pairs": 82750952,
+  "accepted_links": 312498,
+  "accepted_nodes_in_universe": 47219,
+  "evaluation_nodes": 111403,
+  "malicious_nodes": 41,
+  "runtime_seconds": 221.58607149124146,
+  "scope": "Exploratory retrospective hybrid transfer",
+  "detector": "ORTHRUS anomaly evidence",
+  "ranker_retrained": false,
+  "gate_retrained": false,
+  "test_label_tuning": false
+}

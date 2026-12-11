@@ -1,0 +1,12 @@
+{
+  "dataset": "CLEARSCOPE_E3",
+  "validation_events": 2481,
+  "test_events": 727885,
+  "normalization": "Validation empirical CDF",
+  "timestamp_unit": "seconds",
+  "window": 90,
+  "sensor": "constant placeholder",
+  "entity_mapping": "provenance node IDs",
+  "test_labels_used": false,
+  "scope": "Exploratory retrospective component transfer"
+}

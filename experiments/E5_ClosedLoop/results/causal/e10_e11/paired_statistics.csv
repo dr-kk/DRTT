@@ -1,0 +1,2 @@
+comparison,metric,mean_difference,ci_lower,ci_upper
+DensityAware minus Global,matched_FP_TP_difference_per_seed_cluster,3.1,-1.2,6.7

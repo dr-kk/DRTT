@@ -1,0 +1,18 @@
+{
+  "val": {
+    "windows": 62,
+    "merged_windows": 62,
+    "raw_events": 34699,
+    "start_ns": 1522662242562000000,
+    "end_ns": 1522713594073000000,
+    "file_size_MB": 1.878932
+  },
+  "test": {
+    "windows": 1342,
+    "merged_windows": 1336,
+    "raw_events": 3781715,
+    "start_ns": 1523404800002000000,
+    "end_ns": 1523577540208000000,
+    "file_size_MB": 204.464747
+  }
+}

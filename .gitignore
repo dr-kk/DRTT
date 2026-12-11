@@ -31,3 +31,32 @@ venv/
 *.pem
 *.key
 
+
+# DRTT local experimental artifacts
+__pycache__/
+*.pyc
+*.bin
+*.pth
+*.TemporalData.simple
+*.npy
+*.gz
+*.zip
+*.tar
+*.db
+*.sql
+.env
+.venv/
+
+# External repositories and generated datasets
+/experiments/E7_PublicValidation/orthrus/
+/experiments/E7_PublicValidation/DRTT_Public_Validation_Starter/
+/experiments/E12C_PublicTransfer/val/
+/experiments/E12C_PublicTransfer/test/
+
+# Large intermediate results
+/experiments/E13_IndependentTransfer/*_raw.csv
+/experiments/E13_IndependentTransfer/*_adapted*.csv
+/experiments/E13_IndependentTransfer/e13_detector_selected.csv
+/experiments/E5_ClosedLoop/results/causal/e10_e11/precision_recall.csv
+/experiments/E5_ClosedLoop/results/causal/e10_e11/risk_coverage.csv
+

@@ -1,0 +1,15 @@
+{
+  "experiment": "E6-Oracle-Mapped-Diagnostic",
+  "accepted_observation_edges": 3765,
+  "same_action_observation_edges": 1333,
+  "correct_cross_action_observation_edges": 144,
+  "unique_predicted_cross_action_edges": 2350,
+  "true_action_edges": 600,
+  "action_tp": 144,
+  "action_fp": 2206,
+  "action_fn": 456,
+  "oracle_mapped_precision": 0.061277,
+  "oracle_mapped_recall": 0.24,
+  "oracle_mapped_f1": 0.097627,
+  "warning": "Action IDs used only in evaluation. This is not deployable action reconstruction."
+}

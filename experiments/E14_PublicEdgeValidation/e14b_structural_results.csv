@@ -1,0 +1,5 @@
+subset,method,links,directed_handoff_rate,nonself_handoff_rate,same_source_rate,same_destination_rate,mean_gap_seconds,temporal_violations
+All eligible,DRTT,2,0.5,0.0,0.5,0.5,1.0,0
+All eligible,Nearest,2,0.5,0.5,0.0,0.5,1.0,0
+DRTT rejected children,DRTT,2,0.5,0.0,0.5,0.5,1.0,0
+DRTT rejected children,Nearest,2,0.5,0.5,0.0,0.5,1.0,0
